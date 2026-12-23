@@ -1,0 +1,22 @@
+package VOLT_A.byZincn.m_system;
+
+import VOLT_A.byZincn.m_system.functional_units.Window;
+import org.lwjgl.glfw.GLFW;
+
+public class StartingUp {
+    public static void start(){
+        //initialize GLFW
+        if(!GLFW.glfwInit()){
+            throw new IllegalStateException("Unable to initialize GLFW");
+        }
+
+        //create window
+        Window.create();
+
+        //bind openGL context with current thread
+        GLFW.glfwMakeContextCurrent(Window.window);
+
+        //activate VSync
+        GLFW.glfwSwapInterval(1);
+    }
+}
