@@ -1,0 +1,16 @@
+[
+  {
+    "button_id": "start_game",
+    "relX": 0.5,
+    "relY": 0.4,
+    "width": 0.1875,
+    "height": 0.083333,
+    "visible": true,
+    "enabled": true,
+
+    "judgeOffsetX": 0,
+    "judgeOffsetY": 0,
+    "judgeWidth": 0.1875,
+    "judgeHeight": 0.083333
+  }
+]

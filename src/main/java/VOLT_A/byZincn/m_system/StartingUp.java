@@ -1,5 +1,6 @@
 package VOLT_A.byZincn.m_system;
 
+import VOLT_A.byZincn.a_system.render_rel.RenderBaseBehavior;
 import VOLT_A.byZincn.m_system.functional_units.Window;
 import org.lwjgl.glfw.GLFW;
 
@@ -18,5 +19,8 @@ public class StartingUp {
 
         //activate VSync
         GLFW.glfwSwapInterval(1);
+
+        //init render
+        RenderBaseBehavior.init();
     }
 }
