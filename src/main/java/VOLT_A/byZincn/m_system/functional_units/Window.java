@@ -14,7 +14,7 @@ public class Window {
         Window.window = GLFW.glfwCreateWindow(
                 width,
                 height,
-                "FG26",
+                "VOLT:A",
                 0,
                 0
         );
