@@ -1,4 +1,4 @@
-package VOLT_A.byZincn.s_system.base_modules;
+package VOLT_A.byZincn.s_system.functional_units.data_storage_obj;
 
 public class Button {
     // Identity

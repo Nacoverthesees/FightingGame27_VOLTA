@@ -1,7 +1,7 @@
-package VOLT_A.byZincn.s_system.general_func.calc;
+package VOLT_A.byZincn.s_system.functional_units.general_func.calc;
 
 import VOLT_A.byZincn.a_system.data_rel.spc_loaders.ButtonDataLoader;
-import VOLT_A.byZincn.s_system.base_modules.Button;
+import VOLT_A.byZincn.s_system.functional_units.data_storage_obj.Button;
 
 import java.util.ArrayList;
 import java.util.List;

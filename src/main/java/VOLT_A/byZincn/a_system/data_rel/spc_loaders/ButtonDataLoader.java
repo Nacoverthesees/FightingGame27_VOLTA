@@ -1,7 +1,7 @@
 package VOLT_A.byZincn.a_system.data_rel.spc_loaders;
 
 import VOLT_A.byZincn.a_system.data_rel.GeneralDataLoader;
-import VOLT_A.byZincn.s_system.base_modules.Button;
+import VOLT_A.byZincn.s_system.functional_units.data_storage_obj.Button;
 import com.google.gson.reflect.TypeToken;
 
 import java.lang.reflect.Type;

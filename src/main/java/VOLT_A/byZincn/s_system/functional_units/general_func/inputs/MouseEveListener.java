@@ -1,6 +1,6 @@
-package VOLT_A.byZincn.s_system.general_func.inputs;
+package VOLT_A.byZincn.s_system.functional_units.general_func.inputs;
 
-import VOLT_A.byZincn.s_system.base_modules.Button;
+import VOLT_A.byZincn.s_system.functional_units.data_storage_obj.Button;
 import org.lwjgl.glfw.GLFWCursorPosCallback;
 import org.lwjgl.glfw.GLFWMouseButtonCallback;
 

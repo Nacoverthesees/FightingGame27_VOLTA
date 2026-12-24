@@ -1,17 +1,17 @@
-package VOLT_A.byZincn.s_system.general_func.calc;
+package VOLT_A.byZincn.s_system.functional_units.general_func.calc;
 
-import VOLT_A.byZincn.s_system.base_modules.Button;
-import VOLT_A.byZincn.s_system.base_modules.CalcedJudgeZone;
+import VOLT_A.byZincn.s_system.functional_units.data_storage_obj.Button;
+import VOLT_A.byZincn.s_system.functional_units.data_storage_obj.CalcedJudgeZone;
 
 public class JudgeZoneCalc {
-    public void calculate(
+    public static void calculate(
             Button buttonIn,
             double windowWidth,
             double windowHeight
     ){
         if (buttonIn == null) {
             throw new IllegalArgumentException(
-                    "Button or JudgeZone cannot be null."
+                    "Button cannot be null."
             );
         }
 
