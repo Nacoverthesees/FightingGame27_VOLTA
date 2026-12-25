@@ -8,7 +8,7 @@ import java.io.InputStreamReader;
 import java.lang.reflect.Type;
 import java.nio.charset.StandardCharsets;
 
-public class GeneralDataLoad {
+public class LoadGeneralData {
 
     private static final Gson GSON = new Gson();
 
@@ -25,7 +25,7 @@ public class GeneralDataLoad {
         }
 
         try (InputStream input =
-                     GeneralDataLoad.class.getResourceAsStream(path)) {
+                     LoadGeneralData.class.getResourceAsStream(path)) {
 
             if (input == null) {
                 throw new IllegalStateException(

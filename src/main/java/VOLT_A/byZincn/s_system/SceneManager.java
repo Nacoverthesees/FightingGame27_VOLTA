@@ -1,6 +1,51 @@
 package VOLT_A.byZincn.s_system;
 
+import VOLT_A.byZincn.a_system.data_rel.spc_loaders.LoadButtonData;
+import VOLT_A.byZincn.s_system.functional_units.general_func.data_trans.ButtonDataTransmission;
+import VOLT_A.byZincn.s_system.functional_units.general_func.inputs.MouseEveListener;
+import VOLT_A.byZincn.s_system.functional_units.general_func.operation.ButtonStateManagement;
+
 public class SceneManager {
     public static Scene currentScene;
 
+    //start a scene
+    public static void start(Scene scene){
+        LoadButtonData.load();
+        MouseEveListener.listen();
+
+        currentScene = scene;
+        currentScene.init();
+
+        ButtonDataTransmission.transmit(currentScene.getButtons());
+    }
+
+    //Operate scene switch
+    public static void switchScene(Scene scene){
+        if (currentScene != null){
+            currentScene.shutdown();
+        }
+
+        currentScene = scene;
+        currentScene.init();
+        ButtonDataTransmission.transmit(currentScene.getButtons());
+    }
+
+    //Maintaining
+    public static void maintain(){
+        ButtonStateManagement.work();
+
+        if (currentScene != null){
+            currentScene.maintain();
+        }
+    }
+
+    //Shutdown
+    public static void shutDown(){
+        if (currentScene != null){
+            currentScene.shutdown();
+        }
+
+        ButtonStateManagement.stop();
+        MouseEveListener.shutdown();
+    }
 }

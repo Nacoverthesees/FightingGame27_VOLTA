@@ -22,5 +22,7 @@ public class StartingUp {
 
         //init render
         RenderBaseBehavior.init();
+
+
     }
 }
