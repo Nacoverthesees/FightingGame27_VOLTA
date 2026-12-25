@@ -1,10 +1,15 @@
 package VOLT_A.byZincn.m_system;
 
+import VOLT_A.byZincn.a_system.image_rel.TextureLoader;
 import VOLT_A.byZincn.m_system.functional_units.Window;
+import VOLT_A.byZincn.s_system.SceneManager;
 import org.lwjgl.glfw.GLFW;
 
 public class ShuttingDown {
     public static void stop(){
+        SceneManager.shutDown();
+        TextureLoader.cleanup();
+
         GLFW.glfwDestroyWindow(Window.window);
         GLFW.glfwTerminate();
     }

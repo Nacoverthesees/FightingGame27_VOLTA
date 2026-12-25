@@ -2,6 +2,8 @@ package VOLT_A.byZincn.m_system;
 
 import VOLT_A.byZincn.a_system.render_rel.RenderBaseBehavior;
 import VOLT_A.byZincn.m_system.functional_units.Window;
+import VOLT_A.byZincn.s_system.SceneManager;
+import VOLT_A.byZincn.s_system.spc_scenes.LoginScene;
 import org.lwjgl.glfw.GLFW;
 
 public class StartingUp {
@@ -23,6 +25,8 @@ public class StartingUp {
         //init render
         RenderBaseBehavior.init();
 
+        //load first scene
+        SceneManager.start(new LoginScene());
 
     }
 }

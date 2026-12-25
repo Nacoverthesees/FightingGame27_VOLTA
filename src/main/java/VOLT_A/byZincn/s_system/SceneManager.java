@@ -1,6 +1,7 @@
 package VOLT_A.byZincn.s_system;
 
 import VOLT_A.byZincn.a_system.data_rel.spc_loaders.LoadButtonData;
+import VOLT_A.byZincn.a_system.image_rel.preloads.PreloadButtonTexture;
 import VOLT_A.byZincn.s_system.functional_units.general_func.data_trans.ButtonDataTransmission;
 import VOLT_A.byZincn.s_system.functional_units.general_func.inputs.MouseEveListener;
 import VOLT_A.byZincn.s_system.functional_units.general_func.operation.ButtonStateManagement;
@@ -12,6 +13,7 @@ public class SceneManager {
     public static void start(Scene scene){
         LoadButtonData.load();
         MouseEveListener.listen();
+        PreloadButtonTexture.preload();
 
         currentScene = scene;
         currentScene.init();

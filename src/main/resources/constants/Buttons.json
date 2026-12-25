@@ -7,6 +7,10 @@
     "height": 0.083333,
     "visible": true,
     "enabled": true,
+    "src": "visual/ui/temp1.png",
+    "hover_src": "visual/ui/temp2.png",
+    "press_src": "visual/ui/temp3.png",
+    "disable_src": "visual/ui/temp4.png",
 
     "judgeOffsetX": 0,
     "judgeOffsetY": 0,
