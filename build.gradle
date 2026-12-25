@@ -38,5 +38,5 @@ dependencies {
 }
 
 application {
-    mainClass = 'com.byZincn.fg26.m_system.Main'
+    mainClass = 'VOLT_A.byZincn.m_system.Main'
 }

@@ -2,6 +2,7 @@ package VOLT_A.byZincn.s_system.functional_units.general_func.data_trans;
 
 import VOLT_A.byZincn.s_system.functional_units.data_storage_obj.Button;
 import VOLT_A.byZincn.s_system.functional_units.general_func.inputs.MouseEveListener;
+import VOLT_A.byZincn.s_system.functional_units.general_func.operation.ButtonStateManagement;
 
 import java.util.HashMap;
 import java.util.List;
@@ -31,5 +32,6 @@ public class ButtonDataTransmission {
         }
 
         MouseEveListener.setButtons(buttonIn);
+        ButtonStateManagement.setButtons(buttonMap);
     }
 }
