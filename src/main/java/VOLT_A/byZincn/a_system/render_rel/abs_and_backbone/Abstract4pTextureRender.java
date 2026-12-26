@@ -71,7 +71,7 @@ public abstract class Abstract4pTextureRender implements RenderModule {
 
         glBufferData(
                 GL_ARRAY_BUFFER,
-                VERTEX_COUNT * VERTEX_FLOAT_COUNT * Float.BYTES,
+                VERTEX_FLOAT_COUNT * Float.BYTES,
                 GL_DYNAMIC_DRAW
         );
 
@@ -81,7 +81,7 @@ public abstract class Abstract4pTextureRender implements RenderModule {
                 2,
                 GL_FLOAT,
                 false,
-                VERTEX_FLOAT_COUNT * Float.BYTES,
+                FLOATS_PER_VERTEX * Float.BYTES,
                 0L
         );
         glEnableVertexAttribArray(0);
@@ -92,7 +92,7 @@ public abstract class Abstract4pTextureRender implements RenderModule {
                 2,
                 GL_FLOAT,
                 false,
-                VERTEX_FLOAT_COUNT * Float.BYTES,
+                FLOATS_PER_VERTEX * Float.BYTES,
                 2L * Float.BYTES
         );
 
