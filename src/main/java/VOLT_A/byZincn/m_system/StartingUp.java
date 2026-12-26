@@ -27,6 +27,5 @@ public class StartingUp {
 
         //load first scene
         SceneManager.start(new LoginScene());
-
     }
 }
