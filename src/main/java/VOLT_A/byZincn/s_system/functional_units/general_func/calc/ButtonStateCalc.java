@@ -11,10 +11,16 @@ public class ButtonStateCalc {
         for (Button button : buttonIn.values()){
             button.trigger = false;
         }
+
         //update hover state
-        for (Button button : buttonIn.values()){
-            button.hovered = MouseEveListener.hoveredEvent
+        for (Button button : buttonIn.values()) {
+            button.hovered = MouseEveListener.hoverState
                     && button.button_id.equals(MouseEveListener.hoveredID);
+        }
+
+        //handle mouse press
+        if (MouseEveListener.leftButtonPressedEvent){
+            Button button = buttonIn.get(MouseEveListener.pressedButtonID);
 
             if (button != null){
                 button.pressed = true;

@@ -18,7 +18,7 @@ public class MouseEveListener {
     //event record
     public static boolean leftButtonPressedEvent;
     public static boolean leftButtonReleasedEvent;
-    public static boolean hoveredEvent;
+    public static boolean hoverState;
     // mouse position
     public static double cursorX;
     public static double cursorY;
@@ -83,7 +83,7 @@ public class MouseEveListener {
 
     public static void updateHoveredID(){
         hoveredID = null;
-        hoveredEvent = false;
+        hoverState = false;
 
         // traverse button list
         for (Button button : buttons) {
@@ -101,7 +101,7 @@ public class MouseEveListener {
                             cursorY <= zone.CalcedOffsetY + zone.CalcedHeight;
             if (inside) {
                 hoveredID = button.button_id;
-                hoveredEvent = true;
+                hoverState = true;
                 break;
             }
         }
@@ -120,7 +120,7 @@ public class MouseEveListener {
         releasedButtonID = null;
         leftButtonPressedEvent = false;
         leftButtonReleasedEvent = false;
-        hoveredEvent = false;
+        hoverState = false;
         hoveredID = null;
     }
 }

@@ -1,6 +1,7 @@
 package VOLT_A.byZincn.m_system;
 
 import VOLT_A.byZincn.a_system.render_rel.RenderBaseBehavior;
+import VOLT_A.byZincn.a_system.render_rel.RenderSchedule;
 import VOLT_A.byZincn.m_system.functional_units.Window;
 import VOLT_A.byZincn.s_system.SceneManager;
 import VOLT_A.byZincn.s_system.spc_scenes.LoginScene;
@@ -24,6 +25,9 @@ public class StartingUp {
 
         //init render
         RenderBaseBehavior.init();
+
+        //init renderer
+        RenderSchedule.init();
 
         //load first scene
         SceneManager.start(new LoginScene());

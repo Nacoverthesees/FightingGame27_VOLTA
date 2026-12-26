@@ -1,5 +1,7 @@
 package VOLT_A.byZincn.m_system;
 
+import VOLT_A.byZincn.a_system.render_rel.RenderBaseBehavior;
+import VOLT_A.byZincn.a_system.render_rel.RenderSchedule;
 import VOLT_A.byZincn.m_system.functional_units.Clock;
 import VOLT_A.byZincn.m_system.functional_units.Window;
 import VOLT_A.byZincn.s_system.SceneManager;
@@ -14,6 +16,11 @@ public class Maintaining {
 
             //update clock
             Clock.time = GLFW.glfwGetTime();
+
+            //update render
+            RenderBaseBehavior.update();
+            RenderSchedule.update();
+            RenderBaseBehavior.upload();
 
             //maintain scene
             SceneManager.maintain();
