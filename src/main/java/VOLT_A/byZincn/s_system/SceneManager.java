@@ -12,8 +12,8 @@ public class SceneManager {
     //start a scene
     public static void start(Scene scene){
         LoadButtonData.load();
-        MouseEveListener.listen();
         PreloadButtonTexture.preload();
+        MouseEveListener.listen();
 
         currentScene = scene;
         currentScene.init();

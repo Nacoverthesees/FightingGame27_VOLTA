@@ -10,6 +10,7 @@ public class ShuttingDown {
     public static void stop(){
         RenderSchedule.cleanup();
         SceneManager.shutDown();
+        RenderSchedule.cleanup();
         TextureLoader.cleanup();
 
         GLFW.glfwDestroyWindow(Window.window);

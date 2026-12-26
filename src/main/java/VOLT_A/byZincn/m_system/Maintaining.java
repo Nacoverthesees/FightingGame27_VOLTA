@@ -24,6 +24,11 @@ public class Maintaining {
 
             //maintain scene
             SceneManager.maintain();
+
+            //update render
+            RenderBaseBehavior.update();
+            RenderSchedule.update();
+            RenderBaseBehavior.upload();
         }
     }
 }

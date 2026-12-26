@@ -25,12 +25,12 @@ public class StartingUp {
 
         //init render
         RenderBaseBehavior.init();
+        RenderSchedule.init();
 
         //init renderer
         RenderSchedule.init();
 
         //load first scene
         SceneManager.start(new LoginScene());
-
     }
 }
