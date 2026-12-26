@@ -18,6 +18,7 @@ public class Button {
     public String hoverSrc;
     public String pressedSrc;
     public String disabledSrc;
+    public String currentSrc;
     // Visibility and interaction
     public boolean visible = true;
     public boolean enabled = true;
