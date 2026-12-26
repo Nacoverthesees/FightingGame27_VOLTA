@@ -20,9 +20,11 @@ public class JudgeZoneCalc {
         }
 
         buttonIn.calcedJudgeZone.CalcedOffsetX =
-                (buttonIn.relX + buttonIn.judgeOffsetX) * windowWidth;
+                (buttonIn.relX + buttonIn.judgeOffsetX
+                        - buttonIn.judgeWidth / 2.0) * windowWidth;
         buttonIn.calcedJudgeZone.CalcedOffsetY =
-                (buttonIn.relY + buttonIn.judgeOffsetY) * windowHeight;
+                (buttonIn.relY + buttonIn.judgeOffsetY
+                        - buttonIn.judgeHeight / 2.0) * windowHeight;
         buttonIn.calcedJudgeZone.CalcedWidth =
                 buttonIn.judgeWidth * windowWidth;
         buttonIn.calcedJudgeZone.CalcedHeight =
