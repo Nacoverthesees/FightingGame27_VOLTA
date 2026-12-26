@@ -50,7 +50,7 @@ public abstract class Abstract4pTextureRender implements RenderModule {
             uniform sampler2D textureSampler;
 
             void main() {
-                FragColor = texture(buttonTexture, TexCoord);
+                FragColor = texture(textureSampler, TexCoord);
             }
             """;
 
