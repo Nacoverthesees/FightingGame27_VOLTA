@@ -13,6 +13,17 @@ public abstract class GeneralSceneOps implements Scene{
     // Subclasses define their own Button selection
     protected abstract String[] getButtonIds();
 
+    public final boolean generalButtonUpdates(){
+        for (Button button : selectedButton){
+            if (button.trigger && button.targetScene != null){
+                SceneManager.switchScene(button.targetScene);
+                return true;
+            }
+        }
+
+        return false;
+    }
+
     @Override
     public final void init(){
         selectedButton = ButtonSelection.select(getButtonIds());

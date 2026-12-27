@@ -28,6 +28,6 @@ public class StartingUp {
         RenderSchedule.init();
 
         //load first scene
-        SceneManager.start(new LoginScene());
+        SceneManager.start("LoginScene");
     }
 }

@@ -11,6 +11,7 @@
     "hoverSrc": "visual/ui/temp2.png",
     "pressedSrc": "visual/ui/temp3.png",
     "disableSrc": "visual/ui/temp4.png",
+    "targetScene": "MainScene",
 
     "judgeOffsetX": 0,
     "judgeOffsetY": 0,
