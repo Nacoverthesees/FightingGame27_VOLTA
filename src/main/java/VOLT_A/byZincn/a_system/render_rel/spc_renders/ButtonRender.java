@@ -1,13 +1,13 @@
 package VOLT_A.byZincn.a_system.render_rel.spc_renders;
 
 import VOLT_A.byZincn.a_system.image_rel.TextureLoader;
-import VOLT_A.byZincn.a_system.render_rel.abs_and_backbone.Abstract4pTextureRender;
+import VOLT_A.byZincn.a_system.render_rel.abs_and_backbone.General4pTextureRender;
 import VOLT_A.byZincn.s_system.functional_units.data_storage_obj.Button;
 import VOLT_A.byZincn.s_system.functional_units.general_func.operation.ButtonStateManagement;
 
 import java.util.Map;
 
-public class ButtonRender extends Abstract4pTextureRender {
+public class ButtonRender extends General4pTextureRender {
 
     @Override
     public void update() {
