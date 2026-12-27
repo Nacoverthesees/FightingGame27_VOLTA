@@ -7,6 +7,6 @@ import java.util.List;
 public interface Scene {
     void init();
     List<Button> getButtons();
-    void maintain();
+    void update();
     void shutdown();
 }

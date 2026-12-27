@@ -37,7 +37,7 @@ public class SceneManager {
         ButtonStateManagement.work();
 
         if (currentScene != null){
-            currentScene.maintain();
+            currentScene.update();
         }
     }
 

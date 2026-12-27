@@ -17,7 +17,7 @@ public class Maintaining {
             //update clock
             Clock.time = GLFW.glfwGetTime();
 
-            //maintain scene
+            //update scene
             SceneManager.maintain();
 
             //update render
