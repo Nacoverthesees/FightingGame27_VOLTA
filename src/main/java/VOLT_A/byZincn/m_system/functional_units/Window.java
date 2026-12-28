@@ -22,5 +22,7 @@ public class Window {
             GLFW.glfwTerminate();
             throw new IllegalStateException("Unable to create window");
         }
+
+
     }
 }

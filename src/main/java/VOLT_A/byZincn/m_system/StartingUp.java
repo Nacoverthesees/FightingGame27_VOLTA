@@ -1,5 +1,6 @@
 package VOLT_A.byZincn.m_system;
 
+import VOLT_A.byZincn.a_system.listerners.ListenWindowTrans;
 import VOLT_A.byZincn.a_system.render_rel.RenderBaseBehavior;
 import VOLT_A.byZincn.a_system.render_rel.RenderSchedule;
 import VOLT_A.byZincn.m_system.functional_units.Window;
@@ -16,6 +17,9 @@ public class StartingUp {
 
         //create window
         Window.create();
+
+        //register window resize callback
+        ListenWindowTrans.registerCallback();
 
         //bind openGL context with current thread
         GLFW.glfwMakeContextCurrent(Window.window);
