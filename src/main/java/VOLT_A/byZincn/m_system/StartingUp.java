@@ -18,9 +18,6 @@ public class StartingUp {
         //create window
         Window.create();
 
-        //register window resize callback
-        ListenWindowTrans.registerCallback();
-
         //bind openGL context with current thread
         GLFW.glfwMakeContextCurrent(Window.window);
 
@@ -30,6 +27,9 @@ public class StartingUp {
         //init render
         RenderBaseBehavior.init();
         RenderSchedule.init();
+
+        //register window size callback
+        ListenWindowTrans.registerCallback();
 
         //load first scene
         SceneManager.start("LoginScene");
