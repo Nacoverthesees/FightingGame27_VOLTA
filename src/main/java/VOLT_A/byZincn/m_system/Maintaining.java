@@ -17,12 +17,7 @@ public class Maintaining {
             //update clock
             Clock.time = GLFW.glfwGetTime();
 
-            //update render
-            RenderBaseBehavior.update();
-            RenderSchedule.update();
-            RenderBaseBehavior.upload();
-
-            //maintain scene
+            //update scene
             SceneManager.maintain();
 
             //update render

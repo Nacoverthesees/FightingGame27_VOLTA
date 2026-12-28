@@ -27,4 +27,5 @@ public class Button {
     public boolean trigger = false;
 
     public CalcedJudgeZone calcedJudgeZone;
+    public String targetScene;
 }

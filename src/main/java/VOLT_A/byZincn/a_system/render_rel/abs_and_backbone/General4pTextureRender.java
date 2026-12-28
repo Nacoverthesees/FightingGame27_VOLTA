@@ -7,7 +7,7 @@ import org.lwjgl.BufferUtils;
 import static org.lwjgl.opengl.GL33.*;
 
 
-public abstract class Abstract4pTextureRender implements RenderModule {
+public abstract class General4pTextureRender implements RenderModule {
 
     //openGl object
     protected int vao;

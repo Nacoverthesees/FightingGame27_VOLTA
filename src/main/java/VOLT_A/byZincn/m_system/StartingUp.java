@@ -1,5 +1,6 @@
 package VOLT_A.byZincn.m_system;
 
+import VOLT_A.byZincn.a_system.listerners.ListenWindowTrans;
 import VOLT_A.byZincn.a_system.render_rel.RenderBaseBehavior;
 import VOLT_A.byZincn.a_system.render_rel.RenderSchedule;
 import VOLT_A.byZincn.m_system.functional_units.Window;
@@ -27,10 +28,10 @@ public class StartingUp {
         RenderBaseBehavior.init();
         RenderSchedule.init();
 
-        //init renderer
-        RenderSchedule.init();
+        //register window size callback
+        ListenWindowTrans.registerCallback();
 
         //load first scene
-        SceneManager.start(new LoginScene());
+        SceneManager.start("LoginScene");
     }
 }
