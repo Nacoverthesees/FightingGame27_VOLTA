@@ -45,6 +45,23 @@ public class ListenWindowTrans {
                 Window.window,
                 framebufferSizeCallback
         );
+
+        // Initialize viewport with actual framebuffer size
+        int[] framebufferWidth = new int[1];
+        int[] framebufferHeight = new int[1];
+
+        GLFW.glfwGetFramebufferSize(
+                Window.window,
+                framebufferWidth,
+                framebufferHeight
+        );
+
+        GL11.glViewport(
+                0,
+                0,
+                framebufferWidth[0],
+                framebufferHeight[0]
+        );
     }
 
     //callback behavior

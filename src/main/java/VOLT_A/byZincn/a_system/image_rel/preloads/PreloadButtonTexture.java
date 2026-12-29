@@ -11,7 +11,7 @@ public class PreloadButtonTexture {
             loadIfPresent(button.src);
             loadIfPresent(button.hoverSrc);
             loadIfPresent(button.pressedSrc);
-            loadIfPresent(button.disabledSrc);
+            loadIfPresent(button.disableSrc);
         }
     }
 

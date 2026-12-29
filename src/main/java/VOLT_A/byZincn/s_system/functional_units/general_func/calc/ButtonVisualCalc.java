@@ -13,7 +13,7 @@ public class ButtonVisualCalc {
             }
 
             if (!button.enabled){
-                button.currentSrc = button.disabledSrc;
+                button.currentSrc = button.disableSrc;
             } else if (button.pressed) {
                 button.currentSrc = button.pressedSrc;
             } else if (button.hovered) {

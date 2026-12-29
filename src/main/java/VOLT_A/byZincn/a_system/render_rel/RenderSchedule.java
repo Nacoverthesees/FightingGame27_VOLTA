@@ -1,6 +1,7 @@
 package VOLT_A.byZincn.a_system.render_rel;
 
 import VOLT_A.byZincn.a_system.render_rel.abs_and_backbone.RenderModule;
+import VOLT_A.byZincn.a_system.render_rel.spc_renders.BgRender;
 import VOLT_A.byZincn.a_system.render_rel.spc_renders.ButtonRender;
 
 import java.util.List;
@@ -8,6 +9,7 @@ import java.util.List;
 public class RenderSchedule {
     private static final List<RenderModule> moduleIn =
             List.of(
+                    new BgRender(),
                     new ButtonRender()
             );
 
