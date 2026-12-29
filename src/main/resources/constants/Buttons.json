@@ -4,7 +4,7 @@
     "relX": 0.5,
     "relY": 0.4,
     "width": 0.1875,
-    "height": 0.083333,
+    "height": 0.1875,
     "visible": true,
     "enabled": true,
     "src": "visual/ui/temp1.png",
@@ -16,6 +16,25 @@
     "judgeOffsetX": 0,
     "judgeOffsetY": 0,
     "judgeWidth": 0.1875,
-    "judgeHeight": 0.083333
+    "judgeHeight": 0.1875
+  },
+  {
+    "button_id": "return_starting_page",
+    "relX": 0.5,
+    "relY": 0.4,
+    "width": 0.1875,
+    "height": 0.1875,
+    "visible": true,
+    "enabled": true,
+    "src": "visual/ui/temp5.png",
+    "hoverSrc": "visual/ui/temp6.png",
+    "pressedSrc": "visual/ui/temp7.png",
+    "disableSrc": "visual/ui/temp8.png",
+    "targetScene": "LoginScene",
+
+    "judgeOffsetX": 0,
+    "judgeOffsetY": 0,
+    "judgeWidth": 0.1875,
+    "judgeHeight": 0.1875
   }
 ]

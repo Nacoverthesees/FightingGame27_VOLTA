@@ -5,7 +5,9 @@ import VOLT_A.byZincn.s_system.GeneralSceneOps;
 public class MainScene extends GeneralSceneOps{
     @Override
     protected String[] getButtonIds(){
-        return new String[]{};
+        return new String[]{
+                "return_starting_page"
+        };
     }
 
     @Override
