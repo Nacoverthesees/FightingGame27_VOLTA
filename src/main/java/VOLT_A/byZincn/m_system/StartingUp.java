@@ -5,7 +5,6 @@ import VOLT_A.byZincn.a_system.render_rel.RenderBaseBehavior;
 import VOLT_A.byZincn.a_system.render_rel.RenderSchedule;
 import VOLT_A.byZincn.m_system.functional_units.Window;
 import VOLT_A.byZincn.s_system.SceneManager;
-import VOLT_A.byZincn.s_system.spc_scenes.LoginScene;
 import org.lwjgl.glfw.GLFW;
 
 public class StartingUp {

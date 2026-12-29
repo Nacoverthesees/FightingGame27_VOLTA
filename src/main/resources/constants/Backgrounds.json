@@ -1,0 +1,10 @@
+[
+  {
+    "scene": "LoginScene",
+    "src": "visual/background/LoginBg.png"
+  },
+  {
+    "scene": "MainScene",
+    "src": "visual/background/MainBg.png"
+  }
+]
