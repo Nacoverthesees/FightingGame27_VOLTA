@@ -1,5 +1,6 @@
 package VOLT_A.byZincn.s_system;
 
+import VOLT_A.byZincn.a_system.data_rel.spc_loaders.LoadBgData;
 import VOLT_A.byZincn.a_system.data_rel.spc_loaders.LoadButtonData;
 import VOLT_A.byZincn.a_system.image_rel.preloads.PreloadBgTexture;
 import VOLT_A.byZincn.a_system.image_rel.preloads.PreloadButtonTexture;
@@ -14,8 +15,10 @@ public class SceneManager {
     //start a scene
     public static void start(String sceneName){
         LoadButtonData.load();
+        LoadBgData.load();
 
         PreloadButtonTexture.preload();
+        PreloadBgTexture.preload();
 
         MouseEveListener.listen();
 
